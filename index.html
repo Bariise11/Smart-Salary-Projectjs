@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Salary Management</title>
+    <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+    <h1>Smart Salary Manager</h1>
+    <div class="container">
+        <label for="salaryInput">Enter your salary (KES):</label>
+        <input type="number" id="salaryInput" placeholder="e.g. 100000">
+        <button onclick="calculateSalary()">Manage Salary</button>
+
+        <div class="result" id="resultDiv" style="display:none;">
+            <p><strong>Entered Salary:</strong> KES <span id="salaryValue"></span></p>
+            <canvas id="salaryChart" width="400" height="400"></canvas>
+
+            <div class="card">
+                <span class="category-name">Must-have (50%)</span>
+                <span id="mustHaveValue"></span>
+            </div>
+            <div class="card">
+                <span class="category-name">Optional (30%)</span>
+                <span id="optionalValue"></span>
+            </div>
+            <div class="card">
+                <span class="category-name">Savings (20%)</span>
+                <span id="savingsValue"></span>
+            </div>
+
+            <p style="text-align:right; margin-top:10px;"><strong>Total Allocation:</strong> KES <span id="totalValue"></span></p>
+        </div>
+    </div>
+    <!-- Chart.js library for rendering charts -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="./script.js"></script>
+    
+    
+</body>
+</html>
